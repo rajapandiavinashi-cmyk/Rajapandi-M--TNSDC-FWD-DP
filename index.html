@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <span id="typed-text"></span><span>|</span>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Details</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+            <center><button id="theme-toggle">Dark Mode</button></center>
+        </nav>
+    </header>
+
+    <br>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm <b>Rajapandi M</b>, I'm a <b>B.sc(IT)</b> &amp; <b>2<sup>nd</sup></b> year student in Ayyun Thiruvalluvar college of arts and science. Bharathiyar University coimbatore. I'm very interested in tha field of WEB DEVELOPMET and WEB DESIGNING</p>
+    </section>
+
+    <section id="details">
+        <h2>More Details</h2>
+        <ul>
+            <li type="circle">My self Rajapandi M</li>
+            <li>B.sc(IT) second <a href="https://nilgiris.nic.in/" target="_blank">Tirupur District</a> Tamil nadu</li>
+            <li>Batminton player in 11<sup>th</sup>, 12<sup>th</sup>, </li>
+            <li>Diploma in MS office-2024</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+            <div class="skill" onclick="openModal('C, C++', 'Details about C, C++')">C, C++</div>
+            <div class="skill" onclick="openModal('HTML, css', 'Details about HTML, css')">HTML, css</div>
+            <div class="skill" onclick="openModal('java, javascript', 'Details about java, JavaScript')">java, javascript</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Extra Skills</h2>
+        <ul>
+            <li>Diploma in MS office</li>
+            <li>Computer typing</li>
+            <li>Web page development</li>
+            <li>Web designing</li>
+            <li>English Communication</li>
+        </ul>
+    </section>
+
+    <section id="Projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project" onclick="openModal('project 1', 'Details about project 1')">Project 1- Students portfolio</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Educational Details</h2>
+        <table border="2px">
+            <tr>
+                <th>SOURCE</th>
+                <th>COURSE</th>
+            </tr>
+            <tr>
+                <td>10<sup>th</sup></td>
+                <td>PLUS TWO</td>
+            </tr>
+            <tr>
+                <td>DEGREE</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>Institution</th>
+            </tr>
+            <tr>
+                <td>Avinashi boys higher secondary school Avinashi</td>
+                <td>Avinashi boys higher secondary school Avinashi</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Ayyan Thiruvalluvar college of arts and science</td>
+            </tr>
+            <tr>
+                <th>Year</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td>2021-2022</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>2022-2024</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>2024-2027</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>Percantage</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td>56 %</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>58 %</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><p>nil</p></td>
+                <td></td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="Personal Information">
+        <h2>Personal Information</h2>
+        <pre>
+<b>NAME</b>:<b>Rajapandi.M</b>
+<b>FATHER NAME</b>:<b>Mohan</b>
+<b>MOTHER NAME</b>:<b>Mallika</b>
+<b>ADDRESS</b>:<b>Palangarai avinashi</b>
+<b>PHONE</b>:<b>6380880278</b>
+<b>E-mail</b>:<b>rajapandiavinashi@gmail.com</b>
+<b>District</b>:<b>Tirupur</b>
+<b>State</b>:<b>Tamil Nadu</b>
+<b>Nationality</b>:<b>Indian</b>
+        </pre>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Details</h2>
+        <pre>Address:<b>Rajapandi.M</b>
+4/882 yuvaraj garden
+palangarai avinashi
+tirupur
+Phone-6380880278</pre>
+        <h4><p>AIM</p></h4>
+    </section>
+
+    <section id="contact-form">
+        <form id="contact-form">
+            <input type="text" id="name" name="name" placeholder="M. Rajapndi" required />
+            <input type="email" id="email" name="email" placeholder="rajapandiavinashi@gmail.com" required />
+            <textarea id="message" name="message" placeholder="Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-body"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 [Your Name]</p>
+        <script src="script.js"></script>
+    </footer>
+</body>
+</html>
